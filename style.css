@@ -1,0 +1,31 @@
+/* WE BEGIN WITH PADDING O AND MARGIN O CAUSE WE WANT TO STYLE IT FROM SCRATCH */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* WE WRITE .CARD BECAUSE ITS A CLASS */
+/* YOU CAN ALSO VISIT CSS TRICKS FOR BOXSHADOWS */
+.card{
+    border: 1px solid;
+    margin: 20px;
+    width: 300px;
+    background: linear-gradient(cyan,grey);
+}
+
+img{
+    width: 100%;
+    border-radius: 8px;
+}
+button{
+    border: none;
+    padding: 20px 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    width:100%;
+    background: rgba(red, green, blue, alpha);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+
+}
